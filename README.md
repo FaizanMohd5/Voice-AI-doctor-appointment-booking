@@ -1,5 +1,7 @@
 # Voice AI Doctor Appointment Assistant
 
+![Voice AI Doctor Appointment Assistant dashboard](assets/dashboard-screenshot.png)
+
 ## Overview
 
 A Pipecat voice assistant for checking doctor availability, booking appointments, and cancelling appointments. The current pipeline uses Gemini for tool selection and conversation, and ElevenLabs for realtime speech-to-text and text-to-speech. Clinic records are stored in JSON; Google Calendar is not required.
